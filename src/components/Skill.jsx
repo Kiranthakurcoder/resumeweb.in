@@ -1,98 +1,195 @@
 import React from "react";
+import { motion } from "framer-motion";
+
 import {
   FaHtml5,
   FaCss3Alt,
   FaJs,
   FaReact,
   FaNodeJs,
+  FaBootstrap,
   FaGitAlt,
+  FaGithub,
 } from "react-icons/fa";
-import { motion } from "framer-motion";
-import { SiMysql, SiMongodb } from "react-icons/si";
+
+import {
+  SiTailwindcss,
+  SiExpress,
+  SiMongodb,
+  SiMysql,
+  SiSocketdotio,
+  SiRedux,
+  SiJsonwebtokens,
+} from "react-icons/si";
+
+const skillGroups = [
+  {
+    title: "Frontend Development",
+    description: "Building responsive and interactive user interfaces.",
+    skills: [
+      { name: "HTML5", icon: FaHtml5, color: "#E34F26" },
+      { name: "CSS3", icon: FaCss3Alt, color: "#1572B6" },
+      { name: "JavaScript", icon: FaJs, color: "#F7DF1E" },
+      { name: "React.js", icon: FaReact, color: "#61DAFB" },
+      { name: "Tailwind CSS", icon: SiTailwindcss, color: "#38BDF8" },
+      { name: "Bootstrap", icon: FaBootstrap, color: "#7952B3" },
+    ],
+  },
+  {
+    title: "Backend Development",
+    description: "Developing server-side applications and APIs.",
+    skills: [
+      { name: "Node.js", icon: FaNodeJs, color: "#68A063" },
+      { name: "Express.js", icon: SiExpress, color: "#9CA3AF" },
+      { name: "Socket.IO", icon: SiSocketdotio, color: "#9CA3AF" },
+      { name: "JWT", icon: SiJsonwebtokens, color: "#FB015B" },
+    ],
+  },
+  {
+    title: "Database",
+    description: "Working with databases and application data.",
+    skills: [
+      { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
+      { name: "MySQL", icon: SiMysql, color: "#4479A1" },
+    ],
+  },
+  {
+    title: "Tools & Technologies",
+    description: "Tools and libraries used in development workflows.",
+    skills: [
+      { name: "Git", icon: FaGitAlt, color: "#F05032" },
+      { name: "GitHub", icon: FaGithub, color: "#9CA3AF" },
+      { name: "Redux Toolkit", icon: SiRedux, color: "#764ABC" },
+    ],
+  },
+];
 
 const Skill = () => {
-  const skills = [
-    {
-      name: "HTML",
-      icon: <FaHtml5 className="text-orange-500" />,
-      level: "92%",
-    },
-    {
-      name: "CSS",
-      icon: <FaCss3Alt className="text-blue-500" />,
-      level: "90%",
-    },
-    {
-      name: "JavaScript",
-      icon: <FaJs className="text-yellow-400" />,
-      level: "85%",
-    },
-    {
-      name: "React.js",
-      icon: <FaReact className="text-blue-400" />,
-      level: "80%",
-    },
-    {
-      name: "Node.js",
-      icon: <FaNodeJs className="text-green-500" />,
-      level: "56%",
-    },
-    {
-      name: "Git & GitHub",
-      icon: <FaGitAlt className="text-red-500" />,
-      level: "75%",
-    },
-    {
-      name: "Tailwind CSS",
-      icon: <span className="text-sky-500 text-4xl font-bold">T</span>,
-      level: "80%",
-    },
-    { name: "SQL", icon: <SiMysql className="text-blue-700" />, level: "60%" },
-    {
-      name: "MongoDB",
-      icon: <SiMongodb className="text-green-600" />,
-      level: "55%",
-    },
-  ];
-
   return (
-    <div
+    <section
       id="skills"
-      className="min-h-screen px-4 sm:px-6 py-16 bg-white text-gray-800 overflow-x-hidden"
+      // Pura section background aur text color dark mode ke liye update kiya
+      className="bg-white dark:bg-[#111318] text-gray-900 dark:text-gray-100
+      px-5 sm:px-8 md:px-16 lg:px-24 py-20 md:py-28
+      overflow-hidden transition-colors duration-300"
     >
-      <h2 className="text-3xl sm:text-4xl font-bold text-center text-orange-500 mb-10">
-        My Skills
-      </h2>
-
-      <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 max-w-7xl mx-auto">
-        {skills.map((skill, index) => (
-          <motion.div
-            key={index}
-            initial={{ opacity: 0, scale: 0.8 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6, ease: "easeOut", delay: index * 0.1 }}
-            viewport={{ once: true }}
-            className="bg-white p-4 sm:p-6 rounded-2xl shadow-md hover:shadow-xl transition-all duration-300"
+      <div className="max-w-7xl mx-auto">
+        {/* Heading */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+          className="mb-14"
+        >
+          <p
+            className="text-orange-500 font-semibold tracking-[0.25em]
+          uppercase text-sm mb-4"
           >
-            <div className="flex items-center gap-4 mb-4">
-              <div className="text-3xl sm:text-4xl">{skill.icon}</div>
-              <h3 className="text-xl sm:text-2xl font-semibold">
-                {skill.name}
-              </h3>
-            </div>
-            <div className="w-full bg-gray-300 rounded-full h-3">
-              <div
-                className="bg-orange-500 h-3 rounded-full transition-all duration-500"
-                style={{ width: skill.level }}
-              ></div>
-            </div>
-            <p className="mt-2 text-right font-medium text-gray-600">
-              {skill.level}
-            </p>
-          </motion.div>
-        ))}
+            My Expertise
+          </p>
+
+          <h2
+            className="text-4xl sm:text-5xl md:text-6xl
+          font-bold tracking-tight mb-5"
+          >
+            My Tech <span className="text-orange-500">Stack.</span>
+          </h2>
+
+          <p
+            className="max-w-2xl text-gray-600 dark:text-gray-400
+          text-base sm:text-lg leading-relaxed"
+          >
+            Technologies and tools I use to develop responsive websites,
+            interactive applications, and real-time web experiences.
+          </p>
+        </motion.div>
+
+        {/* Skill Categories */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {skillGroups.map((group, index) => (
+            <motion.div
+              key={group.title}
+              initial={{ opacity: 0, y: 35 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{
+                duration: 0.6,
+                delay: index * 0.12,
+              }}
+              // Group card ka background dark mode ke liye
+              className="group bg-gray-50 dark:bg-[#1b1e26]
+              border border-gray-200 dark:border-gray-800
+              rounded-2xl p-6 sm:p-8
+              hover:border-orange-400 dark:hover:border-orange-500
+              hover:shadow-xl hover:shadow-orange-500/5
+              transition-all duration-300"
+            >
+              {/* Category Heading */}
+              <div className="mb-7">
+                <h3
+                  className="text-xl sm:text-2xl font-bold mb-2
+                group-hover:text-orange-500 transition-colors"
+                >
+                  {group.title}
+                </h3>
+
+                <p className="text-sm text-gray-500 dark:text-gray-400">
+                  {group.description}
+                </p>
+              </div>
+
+              {/* Technology Cards */}
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                {group.skills.map((skill) => {
+                  const Icon = skill.icon;
+
+                  return (
+                    <motion.div
+                      key={skill.name}
+                      whileHover={{ y: -5, scale: 1.03 }}
+                      transition={{ duration: 0.2 }}
+                      className="flex flex-col items-center justify-center
+                      gap-3 min-h-[115px] p-4 rounded-xl
+                      bg-white dark:bg-[#111318]
+                      border border-gray-200 dark:border-gray-800
+                      hover:border-orange-400 dark:hover:border-orange-500
+                      transition-colors duration-300"
+                    >
+                      <Icon
+                        className="text-3xl sm:text-4xl"
+                        style={{ color: skill.color }}
+                      />
+
+                      <span
+                        className="text-xs sm:text-sm
+                      font-semibold text-center
+                      text-gray-700 dark:text-gray-200"
+                      >
+                        {skill.name}
+                      </span>
+                    </motion.div>
+                  );
+                })}
+              </div>
+            </motion.div>
+          ))}
+        </div>
+
+        {/* Bottom Text */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+          className="mt-12 text-center"
+        >
+          <p className="text-gray-500 dark:text-gray-400 text-sm sm:text-base">
+            Always learning, building, and exploring new technologies.
+          </p>
+        </motion.div>
       </div>
-    </div>
+    </section>
   );
 };
 

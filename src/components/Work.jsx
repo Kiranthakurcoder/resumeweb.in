@@ -6,7 +6,8 @@ import { motion } from "framer-motion";
 const Work = () => {
   return (
     <motion.div
-      className="w-full h-full flex flex-col items-center gap-10 px-10 py-10"
+      // Background aur text color dark mode ke liye add kiya
+      className="w-full h-full flex flex-col items-center gap-10 px-10 py-10 bg-white dark:bg-[#111318] transition-colors duration-300"
       initial={{ opacity: 0, y: 50 }}
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.7 }}
@@ -14,7 +15,8 @@ const Work = () => {
     >
       {/* Heading */}
       <motion.h1
-        className="text-4xl font-bold uppercase text-gray-800 text-center"
+        // Heading text color dark mode ke liye add kiya
+        className="text-4xl font-bold uppercase text-gray-800 dark:text-gray-100 text-center transition-colors duration-300"
         initial={{ scale: 0.8, opacity: 0 }}
         whileInView={{ scale: 1, opacity: 1 }}
         transition={{ duration: 0.6 }}
@@ -36,7 +38,7 @@ const Work = () => {
           <img
             src={work1}
             alt="Work Image"
-            className="w-full h-auto rounded-lg transition-transform duration-300 hover:scale-105 hover:shadow-2xl"
+            className="w-full h-auto rounded-lg transition-transform duration-300 hover:scale-105 hover:shadow-2xl dark:opacity-90"
           />
         </motion.div>
 
@@ -51,7 +53,7 @@ const Work = () => {
           <img
             src={work2}
             alt="Work Image"
-            className="w-full h-auto rounded-lg transition-transform duration-300 hover:scale-105 hover:shadow-2xl"
+            className="w-full h-auto rounded-lg transition-transform duration-300 hover:scale-105 hover:shadow-2xl dark:opacity-90"
           />
         </motion.div>
       </div>
