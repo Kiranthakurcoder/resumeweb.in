@@ -5,7 +5,7 @@
 A modern, responsive personal resume/portfolio website built with **React + Vite**.  
 It showcases my skills, projects, education, and contact information in a clean, professional layout.
 
-🔗 **Live Demo:** [ https://eloquent-kashata-8406ac.netlify.app/ ]
+🔗 **Live Demo:** [https://eloquent-kashata-8406ac.netlify.app/](https://eloquent-kashata-8406ac.netlify.app/)
 
 ---
 
