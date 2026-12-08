@@ -1,12 +1,49 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 📄 ResumeWeb.in — Personal Resume Website
 
-Currently, two official plugins are available:
+A modern, responsive personal resume/portfolio website built with **React + Vite**.  
+It showcases my skills, projects, education, and contact information in a clean, professional layout.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 **Live Demo:** [ https://eloquent-kashata-8406ac.netlify.app/ ]
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Features
+
+- ⚡ Fast and lightweight (powered by Vite)
+- 📱 Fully responsive (mobile, tablet, desktop)
+- 🎨 Clean and modern UI
+- 🧩 Component-based architecture (React)
+- 📬 Contact section for easy reach-out
+- 🌙 Smooth scrolling and animations
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| React.js   | UI library |
+| Vite       | Build tool & dev server |
+| JavaScript | Programming language |
+| CSS3       | Styling |
+| ESLint     | Code quality |
+
+
+## 🧑‍💻 Getting Started (Run Locally)
+
+Clone the repository and run it on your machine:
+
+```bash
+# 1. Clone the repo
+git clone https://github.com/Kiranthakurcoder/resumeweb.in.git
+
+# 2. Go into the project folder
+cd resumeweb.in
+
+# 3. Install dependencies
+npm install
+
+# 4. Start the development server
+npm run dev
